@@ -1,0 +1,8 @@
+# pob2 skill copies, refreshed by `pob2 setup`
+.claude/skills/pob2/
+.agents/skills/pob2/
+.dsh/
+
+# never commit secrets
+*.env
+.pob2-runtime/

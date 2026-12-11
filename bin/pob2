@@ -1,0 +1,10 @@
+#!/bin/sh
+# Run pob2 with Jeremy's trade cookie loaded from a private file outside the repo.
+# The file holds one line: POB2_POESESSID=<value>. Without it, pob2 runs unauthenticated.
+secrets="${XDG_CONFIG_HOME:-$HOME/.config}/jerry-poe2/secrets.env"
+if [ -r "$secrets" ]; then
+  set -a
+  . "$secrets"
+  set +a
+fi
+exec "$HOME/.local/bin/pob2" "$@"
