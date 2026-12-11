@@ -48,6 +48,8 @@ Fetch a source once and save it under `<patch line>/cache/<source>/<slug>.md` so
 
 Always run it as `bin/pob2`, never bare `pob2`. The wrapper loads Jeremy's trade cookie from `~/.config/jerry-poe2/secrets.env`, outside this repo, without printing it. Never read, print or copy that file or the cookie.
 
+For trade commands, always pass `--league`. On 2026-12-11, pob2's default league was still the 0.5 league. The 1.0 trade leagues are `Conquerors of Wraeclast` and `Standard`.
+
 To update: rerun the install script from the pob4agents README, then `pob2 update` and `pob2 setup` in this repo.
 
 ## Answers
