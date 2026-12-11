@@ -26,11 +26,11 @@ None yet.
 - pob2 doesn't model Assassin nodes (Lethal Venom, Reaper's Touch, Killstreak, Dark Fortune, Prospero's Coins) as of 2026-12-11. Treat engine numbers with these nodes as provisional.
 - Default poison limit per target is unknown (see [poison](../knowledge/poison.md)).
 
-## Engine status (2026-12-11)
+## Engine status (2026-12-11, 19:00 UTC)
 
-- pob2 0.25.0 loads a Shadow Assassin on the 1.0 passive tree. It flags about 15.8% of new 1.0 passive lines as not parsed yet.
-- pob2 has no data for 1.0 skill gems yet: no skill data for Viper Strike or Cobra Lash in the engine's `Data/Skills`. It says 1.0 gems and items wait on a post-launch data unpack (poe2-v0.2.0).
-- Until then, a campaign plan can't have engine numbers for the poison skills. Run `bin/pob2 update`, then plan.
+- The installed pob2 engine is PoB2 0.25.0 data with upstream dev's "1.0 Export" (PathOfBuilding-PoE2 commit d6633d6) laid over it. That adds the 1.0 gems, bases and uniques. Backup of the plain 0.25.0 engine: `~/.local/share/pob4agents2/engine.bak-0.25.0-data28`.
+- The 1.0 skills still compute 0 damage: upstream hasn't written their skill templates yet. Viper Strike, Cobra Lash, Viper's Bite and Ethereal Knives have empty `baseFlags` (114 of 283 skills in `act_int.lua`). Skills from before 1.0 still compute (a Lightning Arrow test build gave non-zero DPS).
+- Until upstream adds those templates, take poison skill numbers from PoE2DB and mark engine damage `[PoB2未模拟]`. The passive tree, defences and attributes still come from the engine.
 
 ## Decision log
 
