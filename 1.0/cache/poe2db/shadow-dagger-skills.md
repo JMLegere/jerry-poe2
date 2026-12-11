@@ -57,9 +57,7 @@ Coalesce the shadows around you to protect you from harm. While active, any Dark
 
 - Gain (10 — 22) Guard per Darkness consumed
 - Guard duration is 4 seconds
-- Gain 4 Guard per Darkness consumed 14 58 57 57 10 15 64 62 62 12 16 66 64 64 14 17 72 70 70 16 18 78 75 75 18 19 84 80 80 20 20 90 86 86 22 21 23 22 24 23 25 24 26 25 27 26 28 27 29 28 30 29 31 30 32 31 33 32 34 33 35 34 36 35 37 36 38 37 39 38 40 39 41 40 42
 - gain_X_guard_per_darkness_consumed
-- guard_on_darkness_consumed_duration_ms
 
 ## Cobra Lash
 
@@ -71,7 +69,6 @@ Throw a serpentine Projectile that Chains when used from Stealth and feeds on Po
 - Chains +(4 — 6) times when Ambushing
 - Each Projectile 's first Hit against a target affected by non- Necrotic Poison removes that Poison to inflict that many Necrotic Poisons on that target and subsequent targets
 - Cannot otherwise inflict Poison
-- Chains +4 times when Ambushing 5 14 17 17 10 93% 93% 4 6 18 20 20 11 100% 100% 4 7 22 24 24 13 106% 106% 4 8 26 28 28 14 113% 113% 4 9 31 32 32 16 119% 119% 5 10 36 37 37 18 124% 124% 5 11 41 41 41 19 131% 131% 5 12 46 46 46 21 137% 137% 5 13 52 51 51 23 144% 144% 5 14 58 57 57 26 151% 151% 5 15 64 62 62 28 159% 159% 5 16 66 64 64 30 167% 167% 5 17 72 70 70 33 175% 175% 6 18 78 75 75 36 184% 184% 6 19 84 80 80 39 193% 193% 6 20 90 86 86 42 203% 203% 6 21 45 213% 213% 6 22 49 224% 224% 6 23 53 235% 235% 6 24 57 246% 246% 6 25 61 259% 259% 7 26 66 272% 272% 7 27 70 285% 285% 7 28 75 300% 300% 7 29 81 315% 315% 7 30 87 330% 330% 7 31 93 347% 347% 7 32 99 364% 364% 7 33 106 382% 382% 8 34 113 401% 401% 8 35 120 421% 421% 8 36 128 443% 443% 8 37 137 465% 465% 8 38 146 488% 488% 8 39 155 512% 512% 8 40 165 538% 538% 8
 
 ## Eclipse
 
@@ -82,9 +79,6 @@ Build Glory by gaining Darkness . When you have maximum Glory , you may entreat 
 - Requires 100 Glory to use
 - Attacks count as being used from Stealth and expending maximum Darkness Shades ' durations are paused After the first 3 seconds, drains (7.3 — 8) Darkness per second, increasing by 100 % each second
 - 80 % less Darkness gained while active
-- Attacks count as being used from Stealth and expending maximum Darkness Shades ' durations are paused After the first 3 seconds, drains 9.2 Darkness per second, increasing by 100 % each second 13 52 51 51 65 8, 100, 3, 1 14 58 57 57 71 7.9, 100, 3, 1 15 64 62 62 77 7.8, 100, 3, 1 16 66 64 64 84 7.7, 100, 3, 1 17 72 70 70 91 7.6, 100, 3, 1 18 78 75 75 99 7.5, 100, 3, 1 19 84 80 80 107 7.4, 100, 3, 1 20 90 86 86 116 7.3, 100, 3, 1 21 125 7.2, 100, 3, 1 22 135 7.1, 100, 3, 1 23 145 7, 100, 3, 1 24 156 6.9, 100, 3, 1 25 168 6.8, 100, 3, 1 26 180 6.7, 100, 3, 1 27 193 6.6, 100, 3, 1 28 207 6.5, 100, 3, 1 29 222 6.4, 100, 3, 1 30 237 6.3, 100, 3, 1 31 254 6.2, 100, 3, 1 32 271 6.1, 100, 3, 1 33 290 6, 100, 3, 1 34 309 5.9, 100, 3, 1 35 330 5.8, 100, 3, 1 36 352 5.7, 100, 3, 1 37 375 5.6, 100, 3, 1 38 399 5.5, 100, 3, 1 39 425 5.4, 100, 3, 1 40 452 5.3, 100, 3, 1
-- darkness_loss_per_minute_from_eclipse
-- darkness_gained_+%_final_from_eclipse
 
 ## Ethereal Knives
 
@@ -99,7 +93,6 @@ Flip backwards and throw a fan of daggers, multiple of which can Hit the same ta
 - 35 % more Projectile Speed
 - Impales inflicted are Spectral
 - Does not Hit , but Impales targets 1 times as though Hitting
-- Fires 10 Projectiles 1 0 4 4 5 30% 30% 105% 10 2 3 7 7 6 33% 33% 116% 10 3 6 9 9 7 36% 36% 127% 10 4 10 13 13 7 39% 39% 138% 10 5 14 17 17 8 42% 42% 149% 10 6 18 20 20 10 45% 45% 160% 10 7 22 24 24 11 48% 48% 171% 10 8 26 28 28 12 51% 51% 181% 10 9 31 32 32 13 53% 53% 189% 10 10 36 37 37 15 55% 55% 198% 11 11 41 41 41 16 57% 57% 207% 11 12 46 46 46 18 60% 60% 217% 11 13 52 51 51 20 62% 62% 226% 11 14 58 57 57 21 64% 64% 236% 11 15 64 62 62 23 67% 67% 247% 11 16 66 64 64 26 69% 69% 258% 11 17 72 70 70 28 72% 72% 269% 11 18 78 75 75 30 74% 74% 280% 12 19 84 80 80 33 77% 77% 292% 12 20 90 86 86 35 79% 79% 305% 12 21 38 82% 82% 317% 12 22 41 84% 84% 331% 12 23 44 87% 87% 345% 12 24 48 90% 90% 359% 12 25 51 93% 93% 374% 12 26 55 96% 96% 390% 12 27 59 99% 99% 406% 12 28 63 103% 103% 423% 13 29 68 106% 106% 441% 13 30 73 110% 110% 460% 13 31 78 113% 113% 479% 13 32 83 117% 117% 499% 13 33 89 121% 121% 520% 13 34 95 125% 125% 542% 13 35 101 129% 129% 565% 13 36 108 133% 133% 589% 14 37 115 138% 138% 613% 14 38 123 142% 142% 639% 14 39 131 147% 147% 666% 14 40 139 152% 152% 694% 14
 
 ## Shadow Assault
 
@@ -110,7 +103,6 @@ Strike rapidly three times, with the Final Strike creating a Shade that dashes t
 - First and third Attack Hit separately with both weapons while Dual Wielding
 - Shades have (126 — 1533) maximum Life
 - Both weapons Hit separately while Dual Wielding
-- Shades have 20 maximum Life 5 14 17 17 7 57% 57% 128% 126 6 18 20 20 8 61% 61% 138% 167 7 22 24 24 9 66% 66% 147% 214 8 26 28 28 10 69% 69% 156% 267 9 31 32 32 12 73% 73% 164% 327 10 36 37 37 13 77% 77% 172% 393 11 41 41 41 14 80% 80% 181% 469 12 46 46 46 15 84% 84% 190% 551 13 52 51 51 17 89% 89% 199% 641 14 58 57 57 19 93% 93% 209% 740 15 64 62 62 20 98% 98% 220% 847 16 66 64 64 22 103% 103% 231% 964 17 72 70 70 24 108% 108% 242% 1091 18 78 75 75 26 113% 113% 255% 1227 19 84 80 80 28 119% 119% 267% 1374 20 90 86 86 31 125% 125% 281% 1533 21 33 131% 131% 295% 1701 22 36 138% 138% 309% 1883 23 38 144% 144% 325% 2076 24 41 152% 152% 341% 2281 25 44 159% 159% 358% 2502 26 48 167% 167% 376% 2735 27 51 176% 176% 395% 2984 28 55 184% 184% 415% 3245 29 59 194% 194% 435% 3523 30 63 203% 203% 457% 3818 31 67 213% 213% 480% 4130 32 72 224% 224% 504% 4456 33 77 235% 235% 529% 4805 34 82 247% 247% 556% 5168 35 88 259% 259% 584% 5554 36 94 272% 272% 613% 5959 37 100 286% 286% 643% 6383 38 106 300% 300% 676% 6832 39 113 315% 315% 709% 7301 40 121 331% 331% 745% 7794
 
 ## Shroud
 
@@ -124,7 +116,6 @@ Cloak yourself in shadow, dash in the target direction and enter Stealth , creat
 - Hits and Blinds targets within 2.5 metre radius
 - Blinds Unique monsters within 8 metre radius
 - Killing an enemy resets this Skill's Cooldown if it has no uses available and you are not in Stealth
-- Shades have 25 maximum Life 1 0 4 4 12 30% 30% 25 2 3 7 7 13 33% 33% 45 3 6 9 9 15 36% 36% 77 4 10 13 13 18 40% 40% 116 5 14 17 17 20 43% 43% 162 6 18 20 20 22 46% 46% 215 7 22 24 24 25 49% 49% 275 8 26 28 28 28 52% 52% 342 9 31 32 32 31 55% 55% 416 10 36 37 37 34 57% 57% 497 11 41 41 41 38 60% 60% 586 12 46 46 46 41 63% 63% 683 13 52 51 51 45 66% 66% 788 14 58 57 57 49 70% 70% 901 15 64 62 62 54 73% 73% 1022 16 66 64 64 58 77% 77% 1151 17 72 70 70 63 81% 81% 1288 18 78 75 75 69 85% 85% 1433 19 84 80 80 74 89% 89% 1586 20 90 86 86 81 94% 94% 1747 21 87 98% 98% 1917 22 94 103% 103% 2096 23 101 108% 108% 2284 24 109 114% 114% 2481 25 117 119% 119% 2687 26 125 125% 125% 2902 27 134 132% 132% 3126 28 144 138% 138% 3359 29 154 145% 145% 3601 30 165 152% 152% 3852 31 177 160% 160% 4113 32 189 168% 168% 4384 33 202 176% 176% 4665 34 215 185% 185% 4956 35 230 195% 195% 5257 36 245 204% 204% 5568 37 261 214% 214% 5889 38 278 225% 225% 6220 39 296 236% 236% 6561 40 315 248% 248% 6912
 
 ## Viper Strike
 
@@ -152,3 +143,204 @@ Spin forward and throw a volley of knives in a spiral around you, Impaling targe
 - Fires 35 % more Projectiles while Dual Wielding , distributed between your weapons
 - Impales 1 times on Hit
 - 200 % more Impale Magnitude
+
+# Granted and remaining skills
+
+## Assassins Mark
+
+Source: https://poe2db.tw/us/Assassins_Mark
+
+Mark a target, making them more susceptible to being Immobilised . Immobilising the target Activates the Mark , inflicting potent Critical Weakness and Consuming the Mark .
+
+- Limit 1 Marked targets
+- Hits against Marked target cause (25 — 35) % increased Immobilisation buildup
+- Marked target is Frozen , Electrocuted , Stunned or Pinned when Hit while Primed for the corresponding Debuff
+- Inflict 10 Critical Weakness with (25 — 44) % increased Magnitude on the target when Activated
+- Mark duration is 4 seconds
+
+## Bloodstalker
+
+Source: https://poe2db.tw/us/Bloodstalker
+
+Single out your prey and close in for the kill, entering Stealth and creating a Shade . A random nearby enemy is chosen as your Prey, and all other nearby enemies are Deathtouched, reducing their detection range. Killing your Prey heals you and Triggers a bloodsoaked dagger that Chains between Deathtouched enemies. This Skill can be used while using other Skills to interrupt them.
+
+- Shades have (25 — 1747) maximum Life
+- Deathtouch radius is 10 metres
+- 10 % increased movement speed while in Stealth
+- Your Prey is singled out for 8 second duration
+- Recover 15 % of maximum Life when your Prey is slain
+- Killing an enemy resets this Skill's Cooldown if it has no uses available and you are not in Stealth
+- Can't be Evaded
+- While Dual Wielding , both weapons hit with 35 % less damage
+- Always Chains from Deathmarked targets
+
+## Into The Shadows
+
+Source: https://poe2db.tw/us/Into_The_Shadows
+
+Your supernaturally enhanced reflexes allow you to turn the tables on enemies. This Skill is automatically Triggered when you are Hit , causing you to enter Stealth , create a Shade , and dull the senses of enemies around you, reducing their ability to detect you as if they were Blinded .
+
+- Cannot be detected for 2 seconds after entering Stealth
+- Shades have (25 — 1747) maximum Life
+- Dulls the senses of enemies within 10 metre radius
+- Enemy senses are dulled for 4 seconds
+
+## Scapegoat
+
+Source: https://poe2db.tw/us/Scapegoat
+
+When you're caught in a sticky situation, a decoy is the perfect tool to throw pursuers off the scent. While active, being Hit Triggers the creation of a Shade near you.
+
+- Shades have (25 — 1747) maximum Life
+
+## Grasp of Darkness
+
+Source: https://poe2db.tw/us/Grasp_of_Darkness
+
+Inflicts the Engulfed in Darkness Debuff . Targets that are Engulfed in Darkness also explode if they are killed or Immobilised , or if the Debuff is Consumed . The explosion deals Attack damage, and leaves behind a Remnant that grants 3 Darkness when collected.
+
+- Remnants last for 12 seconds
+- Explosion radius is 1.8 metres
+- Engulfed in Darkness duration is 6 seconds
+
+## Virulent Burst
+
+Source: https://poe2db.tw/us/Virulent_Burst
+
+Explodes in an area, applying Poison on Hit .
+
+- Hits inflict Poison
+- 200 % more Magnitude of Poison inflicted
+- Explosion radius is 1.5 metres
+
+## Vipers Bite
+
+Source: https://poe2db.tw/us/Vipers_Bite
+
+Lunge forward and stab a target with a venom-coated blade. If the target is Poisoned , all regular Poison on the target is transformed into Necrotic Poison and its duration is refreshed. Targets that are heavily Poisoned are highlighted, and stabbing one of these targets will lure a massive serpent to attack them, inflicting even more Necrotic Poison . The serpent deals damage when it emerges and again when its jaws slam shut.
+
+- While Dual Wielding , both weapons hit with 35 % less damage
+- Both weapons Hit separately while Dual Wielding
+- Inflicting Necrotic Poison with total predicted damage of at least 10 % of target's Ailment Threshold lures a serpent
+- Hits inflict Poison
+- Poison inflicted is Necrotic
+- 50 % more Magnitude of Poison inflicted
+- While Dual Wielding , both weapons Hit separately with 35 % less damage
+- Bite radius is 1.8 metres
+- Serpent gains 5 % more area of effect for each enemy it has killed in this area, up to 50%
+
+## Duplicity
+
+Source: https://poe2db.tw/us/Duplicity
+
+Prepare yourself to bait an attack and take advantage. The next time a nearby enemy would Hit you, [EngulfInDarkness|Engulf] them and all nearby enemies in Darkness, and teleport behind them in Stealth , leaving a Shade in your position to take the Hit instead and retaliate. Avoiding damage in this way causes you to accumulate Heavy Stun buildup, and none of this Skill's other effects will occur if the Hit Heavy Stuns you.
+
+- Can Block Damage from enemies within 2 metres
+- Can Block Projectile Damage from enemies within 3 metres
+- Shades have (327 — 1533) maximum Life
+- Triggers Grasp of Darkness on enemies within 2.5 metre radius
+- Remnants last for 12 seconds
+- Explosion radius is 1.8 metres
+- Engulfed in Darkness duration is 6 seconds
+
+## Detonate
+
+Source: https://poe2db.tw/us/Detonate
+
+Trigger all of your placed Traps , causing them to detonate in the order in which you placed them. If you use this Skill from Stealth , all of the detonations count as Ambushing , and gain damage from your Darkness .
+
+- Has no Sockets
+- Traps Triggered have (8 — 30) % more area of effect
+
+## Contingency Plan
+
+Source: https://poe2db.tw/us/Contingency_Plan
+
+Dip into your emergency reserves, gaining a temporary Buff that lets you throw more Traps . Each Trap thrown spends a Cooldown use.
+
+- Cooldown does not recover during Buff effect
+- Buff duration is 6 seconds
+- Trap Skills throw 1 additional Traps during Buff effect
+- +4 to Trap Limit during Buff effect
+- (4 — 40) % increased Trap Cooldown Recovery Rate during Buff effect
+
+## Nightmare
+
+Source: https://poe2db.tw/us/Nightmare
+
+Build Glory by creating Shades . When you have maximum Glory , invoke unspeakable powers to create a new Shade , then transform all of your Shades into invulnerable creatures of nightmare. These demonic shades act on their own and no longer copy your Skills or deal your damage, but can move and Attack freely until the energy animating them expires.
+
+- Generate 10 Glory for each Shade you create
+- Requires 100 Glory to use
+- Demon Shade duration is 15 seconds
+- While Dual Wielding , both weapons hit with 30 % more attack speed
+
+## Pestilent Volley
+
+Source: https://poe2db.tw/us/Pestilent_Volley
+
+Jump back and throw multiple knives, which stick into their target or terrain and explode after a short delay. Knives lodged in a Poisoned enemy create a Gas Cloud in the same area, Spreading the strongest Poison affecting the enemy the knife lodged in as Necrotic Poison . The cloud will explode if hit by a Detonator Skill, creating a fiery blast.
+
+- Detonation Time is 0.6 seconds
+- Fires 6 Projectiles
+- Cannot Chain
+- Projectiles are distributed between your weapons while Dual Wielding
+- Explosion radius is 0.6 metres, +1 metre if lodged in a Poisoned target
+- Gains 20 % more Radius per second, up to a maximum of 80 %
+- Cloud duration is 8 seconds
+- Spreads strongest Poison on target to enemies in the cloud as Necrotic Poison
+- Converts 100 % of Physical damage to Fire damage
+
+## Whispers of the Damned
+
+Source: https://poe2db.tw/us/Whispers_of_the_Damned
+
+Whisper a malediction that condemns all who hear it to a shared fate. Chaos damage dealt to one linked target causes every other linked targets to Lose Life equal to a portion the Chaos damage dealt. Also Empowers your subsequent Attacks to deal extra Chaos damage. Does not break Stealth .
+
+- Warcry radius is 6 metres
+- Links enemies' fates for (6.5 — 8) second duration
+- Chaos damage taken by a linked target causes other linked targets to lose Life equal to 25 % of damage taken
+- 10 % less life loss per linked target, up to 50 %
+- Empowers one Attack per 10 enemy Power in range, counting up to 50 Power
+- Empowered Attacks Gain (34 — 49) % of damage as extra Chaos damage
+
+## Shadow Extraction
+
+Source: https://poe2db.tw/us/Shadow_Extraction
+
+Spin forward, Hitting targets around you twice. Hitting an enemy that is Engulfed in Darkness Consumes the Debuff , manifesting a Shade that backstabs the enemy.
+
+- Performs an additional main hand Hit while Dual Wielding
+- Shades have (214 — 1533) maximum Life
+- While Dual Wielding , both weapons hit with 35 % less damage
+- Both weapons Hit separately while Dual Wielding
+
+## Grim Bargain
+
+Source: https://poe2db.tw/us/Grim_Bargain
+
+You've made a dark deal with Prospero. While active, you gain Darkness regeneration when you Critically Hit and your Darkness is more powerful.
+
+- Regenerate 3 Darkness per second if you've dealt a Critical Hit Recently
+- Skills that consume Darkness count as consuming (10 — 22) % increased amount of Darkness
+- gain_X_darkness_on_crit
+
+## Jagged Edge
+
+Source: https://poe2db.tw/us/Jagged_Edge
+
+While active, extracting Impales coats your Melee Weapons in shards. Each shard grants base Physical damage to your Melee Hits .
+
+- Grants (1 — 3) to (2 — 4) added Physical Damage with Melee Attacks per Shard
+- Shard duration is 8 seconds
+- Maximum (5 — 21) shards
+
+## Scrap Collector
+
+Source: https://poe2db.tw/us/Scrap_Collector
+
+Scavenge the battlefield for scrap parts to use as explosives. While active, your Traps and Grenades leave behind Scrap Remnants when they detonate. Collecting Scraps will let you gain Ordnance which allow extra uses of your Trap and Grenade cooldowns.
+
+- (53 — 85) % Surpassing Chance to spawn a Scrap Part Remnant when one of your Grenades or Traps Detonates
+- Scrap Remnants last for (0 — 8) seconds
+- Gain an Ordnance after collecting (4 — 8000) Scrap Parts

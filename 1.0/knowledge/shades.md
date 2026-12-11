@@ -18,3 +18,14 @@ Patch 1.0.0. Source: https://poe2db.tw/us/Shade (cached in `../cache/poe2db/shad
 
 - Enemies target Shades as if they were you, so a Shade is a decoy (the help text says so; how much it helps in a fight needs testing in game).
 - Infiltrator's Perfect Crime: "20% of Damage from Hits is taken from your nearest Shade's Life before you." Needs a living Shade. Infiltrator small node: "Shades have 20% increased maximum Life". See [infiltrator](infiltrator.md).
+
+## More Shade sources (PoE2DB)
+
+- Bloodstalker (Assassin First Blood): enter Stealth and create a Shade; mark a Prey; killing it heals 15% of max Life. https://poe2db.tw/us/Bloodstalker
+- Into The Shadows (Assassin): triggered when you are Hit; enter Stealth and create a Shade. https://poe2db.tw/us/Into_The_Shadows
+- Scapegoat (Infiltrator Perfect Crime): while active, being Hit creates a Shade near you. https://poe2db.tw/us/Scapegoat
+- Duplicity: the next nearby Hit lands on a Shade left in your place while you teleport behind the enemy in Stealth. https://poe2db.tw/us/Duplicity
+- Shadow Extraction: hitting an enemy Engulfed in Darkness consumes it and creates a Shade that backstabs. https://poe2db.tw/us/Shadow_Extraction
+- Nightmare: 10 Glory per Shade created; at 100 Glory, all Shades become invulnerable demons for 15 seconds that act on their own and no longer copy your skills or deal your damage. https://poe2db.tw/us/Nightmare
+
+Shade max Life on these skills scales with gem level, up to 1747 at level 20 on Shroud, Bloodstalker, Into The Shadows and Scapegoat.

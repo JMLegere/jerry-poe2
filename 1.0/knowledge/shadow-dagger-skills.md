@@ -24,4 +24,18 @@ Tier is the Gemcutting tier PoE2DB lists for each gem.
 - Melee: Blade of Night (cleave; triggers Grasp of Darkness; dash and wide hit when Ambushing; 40% more Attack Speed), Shadow Assault (three strikes and a Shade dash).
 - Utility: Shroud (Stealth, Shade decoy, Blind; can be used mid-skill to interrupt), Eclipse (all Attacks count as from Stealth while Darkness lasts), Cloak of Darkness (Darkness to Guard).
 
-Skills with no detail here yet: Viper's Bite, Duplicity, Detonate, Contingency Plan, Nightmare, Pestilent Volley, Whispers of the Damned, Shadow Extraction, Grim Bargain, Jagged Edge, Scrap Collector.
+## Remaining skills (PoE2DB)
+
+- Viper's Bite (9): lunge and stab; turns all regular Poison on the target into Necrotic and refreshes it; inflicts Necrotic Poison with 50% more Magnitude; heavily Poisoned targets lure a serpent. See [poison](poison.md).
+- Pestilent Volley (3): jump back, 6 knives that lodge and explode after 0.6 seconds; in a Poisoned enemy they make a Gas Cloud that spreads its strongest Poison as Necrotic. Converts 100% Physical to Fire.
+- Shadow Extraction (7): spin and hit twice; consumes Engulfed in Darkness to create a Shade that backstabs.
+- Duplicity (9): the next nearby Hit is taken by a Shade while you teleport behind the enemy in Stealth; triggers Grasp of Darkness within 2.5 metres; the avoided Hit adds Heavy Stun buildup.
+- Detonate (9): triggers all placed Traps in order; from Stealth they count as Ambushing and use Darkness; (8—30)% more Trap area.
+- Contingency Plan (11): 6-second buff: Trap skills throw 1 more Trap, +4 Trap limit, faster Trap cooldown recovery.
+- Nightmare (13): 10 Glory per Shade created; at 100 Glory, Shades become invulnerable demons for 15 seconds that act alone and don't deal your damage.
+- Whispers of the Damned (5): warcry, 6 metres; links enemies so Chaos damage to one makes the others lose 25% of it as Life; empowers Attacks with (34—49)% of damage as extra Chaos; doesn't break Stealth.
+- Grim Bargain (spirit 8): Darkness regeneration after crits; Darkness consumed counts as (10—22)% more. See [darkness](darkness.md).
+- Jagged Edge (spirit 4): extracting Impales adds shards of flat Physical damage to Melee Hits. See [impale](impale.md).
+- Scrap Collector (spirit 4): Traps and Grenades leave Scrap; collecting it gives Ordnance for extra Trap and Grenade uses.
+
+Granted skills (from ascendancies or other skills): Grasp of Darkness, Virulent Burst, Assassin's Mark, Bloodstalker, Into The Shadows, Scapegoat. See [assassin](assassin.md), [infiltrator](infiltrator.md), [darkness](darkness.md).

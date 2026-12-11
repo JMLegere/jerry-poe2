@@ -25,4 +25,9 @@ Debuff: 20% less Stealth detection range on the enemy, and your Damaging Ailment
 ## Ways in
 
 - Shroud (Shadow skill, gem tier 1) dashes you into Stealth and leaves a Shade behind. "Killing an enemy resets this Skill's Cooldown if it has no uses available and you are not in Stealth." Source: https://poe2db.tw/us/Shroud.
-- Assassin's Into the Shadows grants a Stealth skill, with a choice of "Deflected Hits do not break Stealth" or "Deflect all Hits while in Stealth". Source: https://poe2db.tw/us/Assassin.
+- Assassin's Into the Shadows grants Into The Shadows: triggered when you are Hit, you enter Stealth, create a Shade and dull enemies' senses within 10 metres for 4 seconds; you can't be detected for 2 seconds. Choose "Deflected Hits do not break Stealth" or "Deflect all Hits while in Stealth". https://poe2db.tw/us/Into_The_Shadows, https://poe2db.tw/us/Assassin
+- Assassin's Bloodstalker: enter Stealth with a Shade and mark a Prey; kills reset its cooldown. https://poe2db.tw/us/Bloodstalker
+- Duplicity: the next nearby Hit is taken by a Shade while you teleport behind the enemy in Stealth. https://poe2db.tw/us/Duplicity
+- Eclipse: every Attack counts as used from Stealth while Darkness lasts. https://poe2db.tw/us/Eclipse
+- Detonate: triggers all placed Traps in order; from Stealth the detonations count as Ambushing and use your Darkness. https://poe2db.tw/us/Detonate
+- Whispers of the Damned doesn't break Stealth. https://poe2db.tw/us/Whispers_of_the_Damned

@@ -18,4 +18,21 @@ Patch 1.0.0. Sources: https://poe2db.tw/us/Impale, GGG 1.0.0 notes https://patho
 ## Infiltrator
 
 - Two small nodes give 15% increased Impale Magnitude each.
-- Target: Maligaro's Workshop: "Impales inflicted are Spectral" and Chaos area damage from Extracting inflicts Neurotoxin. What Spectral Impale and Neurotoxin do is not yet in our notes (open question).
+- Target: Maligaro's Workshop: "Impales inflicted are Spectral" and Chaos area damage from Extracting inflicts Neurotoxin. Defined below.
+
+## Spectral Impale
+
+"Spectral Impales behave identically to Impale, except that when Extracted they add unscalable Chaos damage instead of Physical damage, and cause an explosion that deals unscalable Chaos damage equal to 60% of the stored damage to the target and all other targets within 1.5 metres." https://poe2db.tw/us/Spectral_Impale
+
+## Neurotoxin
+
+- Chaos damage from Hits can inflict it through certain effects. It builds to 100%, then Immobilises the target for 5 seconds, and the target takes 20% increased Chaos damage meanwhile.
+- Base Magnitude: 1% per 5% of the target's Ailment Threshold dealt as Chaos damage. Stacks across Hits; all is lost after 8 seconds without gaining more.
+- Targets are immune for 12 seconds after it ends.
+- Source: https://poe2db.tw/us/Neurotoxin
+
+Inference: with Maligaro's Workshop, Spectral Impale explosions deal Chaos area damage, so extracting them builds Neurotoxin and can lock enemies down. Not tested.
+
+## Jagged Edge
+
+Spirit gem tier 4. While active, extracting Impales coats your melee weapons in shards; each shard adds (1—3) to (2—4) Physical damage to Melee Hits, up to (5—21) shards, 8 seconds each. https://poe2db.tw/us/Jagged_Edge

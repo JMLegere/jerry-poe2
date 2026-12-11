@@ -20,4 +20,14 @@ Patch 1.0.0. Source: https://poe2db.tw/us/Assassin (cached in `../cache/poe2db/a
 
 Offence and bossing heavy (more damage vs Rare and Unique, crit vs Unique, poison). Defence is Stealth-based: Shadowcloak and Deflect in Stealth.
 
-What Reaper's Touch, Killstreak, Soul Contracts, Prospero's Coins, Assassin's Mark and Bloodstalker do in detail is not yet in our notes. pob2 doesn't model these nodes (pob2 `ground`, 2026-12-11).
+pob2 doesn't model these nodes (pob2 `ground`, 2026-12-11).
+
+## Mechanics behind the notables (PoE2DB)
+
+- Reaper's Touch: up to 100. When you Hit a Normal or Magic target you spend 1 to give that Hit Culling Strike with infinite threshold, so it kills outright (derived). All is lost after 10 seconds without gaining any. https://poe2db.tw/us/Reapers_Touch
+- Killstreak: grows with kills in an area; milestones are permanent for that area; after 8 seconds without a kill it falls back to the highest milestone. Milestones: 25 = 15% more Evasion and Energy Shield; 60 = 20 Reaper's Touch (once per area); 100 = 5 Life on Opening Blow; 150 = enemies in your Presence are Haunted; 250 = 8% increased Skill Speed; 400 = Intimidate enemies in Presence on kill; 600 = 5% increased crit chance per second up to 40%, reset on crit; 800 = 50% increased Opening Blow threshold; 1000 = Culling Strike against Uniques with 100% increased threshold. https://poe2db.tw/us/Killstreak
+- Prospero's Coins: socket into the Assassin's ascendancy tree for bonuses; only obtainable or equippable with Prospero's Blade. PoE2DB lists 242 coin modifiers. https://poe2db.tw/us/Prosperos_Coin
+- Soul Contracts: PoE2DB has no page for them (checked /us/Soul_Contracts and /us/Soul_Contract, 404). Open question.
+- Assassin's Mark: marks 1 target for 4 seconds; Hits on it cause (25—35)% increased Immobilisation buildup; Immobilising it consumes the Mark and inflicts 10 Critical Weakness with (25—44)% increased Magnitude. https://poe2db.tw/us/Assassins_Mark
+- Bloodstalker: enter Stealth and create a Shade; a random nearby enemy becomes your Prey for 8 seconds and others are Deathtouched (less detection range, 10 metres). Killing the Prey recovers 15% of max Life and triggers a dagger that Chains between Deathtouched enemies. Kills reset its cooldown when it has no uses and you aren't in Stealth. Usable mid-skill. https://poe2db.tw/us/Bloodstalker
+- Into The Shadows: triggered when you are Hit; enter Stealth, create a Shade, dull enemies' senses within 10 metres for 4 seconds as if Blinded; can't be detected for 2 seconds. https://poe2db.tw/us/Into_The_Shadows
