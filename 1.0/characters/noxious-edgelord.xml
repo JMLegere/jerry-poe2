@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PathOfBuilding2>
+  <Build level="1" className="Shadow" ascendClassName="Assassin" targetVersion="0_1" mainSocketGroup="1"/>
+  <Tree activeSpec="1">
+    <Spec title="Start" treeVersion="1_0" classId="4" ascendClassId="1" nodes=""/>
+  </Tree>
+  <Skills activeSkillSet="1"><SkillSet id="1"/></Skills>
+  <Items activeItemSet="1"><ItemSet id="1"/></Items>
+  <Config/>
+</PathOfBuilding2>
