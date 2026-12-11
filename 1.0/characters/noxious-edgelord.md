@@ -6,6 +6,7 @@
 - **League:** Conquerors of Wraeclast (assumed; trade uses `--league "Conquerors of Wraeclast"`)
 - **Patch:** 1.0.0
 - **Level:** not started
+- **Campaign route:** [noxious-edgelord-campaign.md](noxious-edgelord-campaign.md) (draft, damage not simulated).
 - **Build links:** none yet. Engine starting point: [noxious-edgelord.xml](noxious-edgelord.xml), a blank level 1 Shadow Assassin on the 1.0 tree (`bin/pob2 load --file`).
 
 ## Goal
@@ -37,3 +38,4 @@ None yet.
 - 2026-12-11: Class Shadow, daggers (Jeremy).
 - 2026-12-11: Ascendancy Assassin, "i want assassin for sure" (Jeremy).
 - 2026-12-11: Damage type poison (Jeremy). Name noxious-edgelord (Jeremy).
+- 2026-12-11: Campaign route drafted from PoE2DB and engine tree data, damage not simulated (Jeremy chose this over waiting).

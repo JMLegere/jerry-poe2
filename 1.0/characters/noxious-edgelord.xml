@@ -1,10 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <PathOfBuilding2>
-  <Build level="1" className="Shadow" ascendClassName="Assassin" targetVersion="0_1" mainSocketGroup="1"/>
+  <Build level="40" className="Shadow" ascendClassName="Assassin" targetVersion="0_1" mainSocketGroup="1"/>
   <Tree activeSpec="1">
-    <Spec title="Start" treeVersion="1_0" classId="4" ascendClassId="1" nodes=""/>
+    <Spec title="Campaign draft: 36 points, 8 ascendancy" treeVersion="1_0" classId="4" ascendClassId="1" nodes="44683,12253,13411,14658,15975,19808,22517,26556,26598,29479,29517,30695,32183,32701,32896,33463,34136,35644,4083,42959,43677,44343,45193,45304,48198,49996,50469,52980,55276,58593,59657,60505,6078,61119,62984,63431,65009,5162,42596,22050,25344,11312,49159,12799,40007,63282"/>
   </Tree>
-  <Skills activeSkillSet="1"><SkillSet id="1"/></Skills>
-  <Items activeItemSet="1"><ItemSet id="1"/></Items>
+  <Skills activeSkillSet="1"><SkillSet id="1">
+    <Skill enabled="true" mainActiveSkill="1" mainActiveSkillCalcs="1">
+      <Gem level="1" quality="0" enabled="true" nameSpec="Viper Strike" skillId="ViperStrikePlayer" gemId="Metadata/Items/Gems/SkillGemViperStrike"/>
+    </Skill>
+  </SkillSet></Skills>
+  <Items activeItemSet="1">
+    <Item id="1">Rarity: NORMAL
+Glass Shank
+Glass Shank
+</Item>
+    <ItemSet id="1"><Slot name="Weapon 1" itemId="1"/></ItemSet>
+  </Items>
   <Config/>
 </PathOfBuilding2>
