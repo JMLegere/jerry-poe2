@@ -161,7 +161,7 @@ Normal-monster Life at the act's last area level, times the rarity multiplier. "
 | 5 | 60 | 4834 | 11988 | 38672 | 169383 (Forgotten Mauler, 438% Life) |
 | 6 | 64 | 6203 | 15383 | 49624 | 307173 (Tangible Impulse, 619% Life) |
 
-A gold monster at the end of an act has about as much Life as eight normal monsters, and more than the act boss's opening areas asked for. Gold monsters are the single-target check between bosses.
+A gold monster has the Life of eight normal monsters of its type. Gold monsters are the single-target check between bosses.
 
 ### Packs by act
 
