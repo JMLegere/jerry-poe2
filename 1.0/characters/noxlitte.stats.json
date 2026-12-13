@@ -1,0 +1,15 @@
+{
+  "name": "noxlitte",
+  "taken": "2026-12-13",
+  "source": "bin/pob2 summary and what-if config resistancePenalty on 1.0/characters/noxlitte.pob.txt; quest reward toggles left off as imported",
+  "level": 21,
+  "life": 361,
+  "energyShield": 149,
+  "evasion": 316,
+  "accuracy": null,
+  "dps": null,
+  "maxHitByPenalty": {
+    "-10": { "Physical": 512, "Fire": 464, "Cold": 526, "Lightning": 464, "Chaos": 436 },
+    "-20": { "Physical": 512, "Fire": 425, "Cold": 490, "Lightning": 425, "Chaos": 436 }
+  }
+}

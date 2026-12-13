@@ -4,6 +4,8 @@ Patch 1.0.0. Researched 2026-12-13. This is the list of what a character has to 
 
 How the damage types were found: each boss's PoE2DB page lists its skills. A skill line that converts Physical damage to an element, or that deals a stated element's damage, counts for that element; a boss with attacks and no such line is listed as Physical. The lists show which types a boss has, strongest first by number of skill lines. They don't show how much of its damage each type is. Area levels are from PoE2DB's act pages. "Reward" notes are from Maxroll's 1.0 leveling guide. PoE2DB doesn't mark which bosses are optional; a boss with a reward note and no story role is optional.
 
+What a character needs for each of these, as numbers: [challenge-requirements](../data/challenge-requirements.md).
+
 ## Act 1 (area levels 1 to 15, no resistance penalty)
 
 | Boss | Area (level) | Hits with | Ailments named | Note |
