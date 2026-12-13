@@ -48,13 +48,30 @@ The engine import kept only Dagger Stab, Ghost Dance, Contagion, Plague Bearer a
 | Rings | two Iron Rings | Physical damage to Attacks, +7 Intelligence, Life Regeneration |
 | Belt | Linen Belt | +21 Armour, +8 Strength |
 
+### Damage (SolvedExile, 2026-12-13)
+
+pob2 can't simulate the 1.0 Shadow skills, so damage came from SolvedExile's planner. The poe.ninja code leaves out Viper Strike, so it was added by hand at level 5 with Escalating Poison (as on the poe.ninja page).
+
+| Stat | Value |
+| --- | --- |
+| Viper Strike skill DPS | 69 |
+| Poison DPS (one poison) | 42.2 |
+| Damage per poison | 148.7 |
+| Hit chance | 72% |
+| Mana cost per second / Mana regeneration | 17.75 / 11.2 |
+
+SolvedExile's Life and maximum-hit figures for this build match pob2's exactly.
+
 ## Current problems
 
 1. **No Fire or Lightning Resistance.** Rings, amulet and belt carry no resistance at all, and four rune sockets are empty (weapon 1, weapon 2 aside: body, gloves, boots).
 2. **Weak daggers.** The main hand is an item level 8 base at character level 21. Poison deals 20% of the Hit's Physical and Chaos damage per second ([poison](../knowledge/poison.md)), so the dagger's Physical damage sets Poison damage. The Fire and Lightning rolls on Eagle Skewer add nothing to Poison.
 3. **Spirit.** Ghost Dance and Plague Bearer cost 30 Spirit each in the engine's gem data. The import shows 1 Spirit because it doesn't carry campaign Spirit rewards. Check in game that both are actually on.
 4. **13 of 24 passive points sit off the poison plan.** The engine's prune check: the Essence of the Storm and Shimmering branch (11 points) gives 0% Dagger Stab DPS and 1% EHP; Mystic Stance (2 points) gives nothing and is a dead end. Low Tolerance and Crippling Toxins from the campaign route aren't allocated. Limit: the engine ranks by Dagger Stab hit damage and can't score Poison Magnitude, so this is a lead, not a measured gain.
-5. **Life is low** at 361, with 149 Energy Shield that Poison bypasses.
+5. **Damage is far below the Act 2 bar.** Viper Strike does 69 DPS (SolvedExile). Act 2 asks for 435 (Rudja) to 3,695 (Jamanra) at a 30-second boss kill, and 1,366 to clear level 32 monsters at your speed targets ([challenge-requirements](../data/challenge-requirements.md)).
+6. **Mana runs out.** Viper Strike costs 17.75 Mana per second against 11.2 regeneration.
+7. **Hit chance is 72%.** Accuracy on gear or passives raises every damage number.
+8. **Life is low** at 361, with 149 Energy Shield that Poison bypasses.
 
 ## Decision log
 
@@ -62,3 +79,4 @@ The engine import kept only Dagger Stab, Ghost Dance, Contagion, Plague Bearer a
 - 2026-12-13: Wrote the act and map tier progression plan. Passive order changed from the campaign draft: refund 13 points, deflection notables added, Poison Duration left out.
 - 2026-12-13: Researched what a good build needs at each act ([campaign-benchmarks](../knowledge/campaign-benchmarks.md)) and revised the progression plan with per-stage Evasion, Accuracy, Life and gear targets.
 - 2026-12-13: Built the challenge-requirements dataset (`1.0/data/`) and checked noxlitte's level 21 stats against Acts 2 and 3. Kill-time and survival standards set by Jeremy.
+- 2026-12-13: Damage from SolvedExile (Jeremy chose to paste noxlitte's code there): Viper Strike 69 DPS.

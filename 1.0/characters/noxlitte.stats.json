@@ -7,9 +7,23 @@
   "energyShield": 149,
   "evasion": 316,
   "accuracy": null,
-  "dps": null,
+  "dps": 69,
   "maxHitByPenalty": {
-    "-10": { "Physical": 512, "Fire": 464, "Cold": 526, "Lightning": 464, "Chaos": 436 },
-    "-20": { "Physical": 512, "Fire": 425, "Cold": 490, "Lightning": 425, "Chaos": 436 }
-  }
+    "-10": {
+      "Physical": 512,
+      "Fire": 464,
+      "Cold": 526,
+      "Lightning": 464,
+      "Chaos": 436
+    },
+    "-20": {
+      "Physical": 512,
+      "Fire": 425,
+      "Cold": 490,
+      "Lightning": 425,
+      "Chaos": 436
+    }
+  },
+  "damageSource": "SolvedExile (app.solvedexile.com/poe2), 2026-12-13: noxlitte's PoB code pasted, Viper Strike level 5 with Escalating Poison added by hand because the poe.ninja code omits 1.0 skills; Bursting Plague not found in its picker. Skill DPS 69, Poison DPS 42.2, 148.7 damage per poison, hit chance 72%, mana cost 17.75 per second against 11.2 regeneration. Max hits matched pob2 exactly.",
+  "hitChance": 72
 }
