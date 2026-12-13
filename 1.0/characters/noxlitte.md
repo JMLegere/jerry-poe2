@@ -72,6 +72,9 @@ Viper Strike level 5 with Escalating Poison, everything else as imported. Each t
 | Moon Dagger: 99% increased Physical Damage, +61 Accuracy, 26% Critical Hit Chance | Polished Moon Dagger | 74 | 49.7 | 175.2 | 74% |
 | Skinning Knife: 16% increased Physical Damage, adds 7-11 Physical, +93 Accuracy | Polished Moon Dagger | 74 | 49.8 | 175.9 | 76% |
 | Same Skinning Knife | none | 81 | 63.0 | 221.9 | 79% |
+| Same Skinning Knife | the Moon Dagger above | 80 | 53.9 | 189.8 | 78% |
+
+SolvedExile's breakdown doesn't show whether it counts Viper Strike's +1 Poison while dual wielding.
 
 Control: removing Eagle Skewer's Fire and Lightning mods left its Poison unchanged (148.7), so SolvedExile counts only Physical and Chaos toward Poison, as PoE2DB says.
 
@@ -94,3 +97,4 @@ Control: removing Eagle Skewer's Fire and Lightning mods left its Poison unchang
 - 2026-12-13: Built the challenge-requirements dataset (`1.0/data/`) and checked noxlitte's level 21 stats against Acts 2 and 3. Kill-time and survival standards set by Jeremy.
 - 2026-12-13: Damage from SolvedExile (Jeremy chose to paste noxlitte's code there): Viper Strike 69 DPS.
 - 2026-12-13: Tested two main-hand daggers and one-dagger play in SolvedExile (table above).
+- 2026-12-13: Tested dual wielding both new daggers in SolvedExile: 80 DPS against 81 with one dagger.
