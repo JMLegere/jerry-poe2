@@ -5,6 +5,7 @@
 - **League:** Conquerors of Wraeclast
 - **Patch:** 1.0.0
 - **Plan it follows:** [noxious-edgelord](noxious-edgelord.md) (Assassin, poison daggers) and its [campaign route](noxious-edgelord-campaign.md).
+- **Progression plan:** [noxlitte-progression.md](noxlitte-progression.md): build at each act and map tier.
 - **Build code:** [noxlitte.pob.txt](noxlitte.pob.txt), exported from the character's poe.ninja profile page. Load with `bin/pob2 load --file 1.0/characters/noxlitte.pob.txt`.
 
 ## How to re-import
@@ -57,3 +58,4 @@ The engine import kept only Dagger Stab, Ghost Dance, Contagion, Plague Bearer a
 ## Decision log
 
 - 2026-12-13: Imported at level 21 from the poe.ninja profile page. First diagnosis written above. No changes applied yet.
+- 2026-12-13: Wrote the act and map tier progression plan. Passive order changed from the campaign draft: refund 13 points, deflection notables added, Poison Duration left out.
