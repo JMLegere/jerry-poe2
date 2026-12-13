@@ -1,0 +1,59 @@
+# noxlitte
+
+- **Class:** Shadow, no ascendancy yet
+- **Level:** 21 (imported 2026-12-13)
+- **League:** Conquerors of Wraeclast
+- **Patch:** 1.0.0
+- **Plan it follows:** [noxious-edgelord](noxious-edgelord.md) (Assassin, poison daggers) and its [campaign route](noxious-edgelord-campaign.md).
+- **Build code:** [noxlitte.pob.txt](noxlitte.pob.txt), exported from the character's poe.ninja profile page. Load with `bin/pob2 load --file 1.0/characters/noxlitte.pob.txt`.
+
+## How to re-import
+
+The character is too low level for poe.ninja's public builds snapshot, so `bin/pob2 import <poe.ninja profile URL>` fails with "not indexed". The working route on 2026-12-13: sign in to poe.ninja with the Path of Exile account, open the PoE2 profile, press "Refresh character list" and "Refresh character", then save the code behind "Import code for Path of Building" to `noxlitte.pob.txt`.
+
+## Snapshot (engine, 2026-12-13)
+
+From `bin/pob2 diagnose` on the imported code. The engine applies the full end-of-campaign resistance penalty, so in-game resistances at level 21 read higher than these.
+
+| Stat | Value |
+| --- | --- |
+| Life / Energy Shield / Mana | 361 / 149 / 243 |
+| Evasion / Armour | 316 / 21 |
+| Fire / Cold / Lightning / Chaos resistance | -60% / -44% / -60% / 0% |
+| Max hit: Physical / Elemental / Chaos | 512 / 319 / 436 |
+| Passive points | 24 allocated, ascendancy 0/8 |
+| Dagger Stab DPS | 8.6 (the only attack the engine can simulate) |
+
+Gear gives +16% Cold Resistance in total and no Fire or Lightning Resistance (derived from the engine's -60/-44/-60 with one shared penalty).
+
+### Skills in game (from the poe.ninja character page)
+
+Dagger Stab (Brutality I, Rapid Attacks I), Blade of Night (Brutality I, Find Weakness), Ethereal Knives (Chain I, Brutality I), Viper Strike (Escalating Poison, Bursting Plague), Shroud (Conceal, Magnified Area I), Plague Bearer (Brutality I, Bursting Plague), Contagion (Profanity), Whispers of the Damned (Magnified Area I), Shrapnel Trap, Ghost Dance.
+
+The engine import kept only Dagger Stab, Ghost Dance, Contagion, Plague Bearer and Thorns. It dropped Viper Strike, Blade of Night, Ethereal Knives, Shroud, Whispers of the Damned and Shrapnel Trap, because upstream has no skill templates for them yet (see [noxious-edgelord](noxious-edgelord.md), Engine status).
+
+### Gear
+
+| Slot | Item | Mods that matter |
+| --- | --- | --- |
+| Weapon 1 | Eagle Skewer, Crone Knife, item level 8 | Adds 7 to 12 Physical, 1 to 4 Fire, 1 to 16 Lightning; Lesser Iron Rune; 1 open socket |
+| Weapon 2 | Polished Moon Dagger of Menace, item level 25 | Adds 9 to 13 Physical; 11% Critical Hit Chance; 1 open socket |
+| Helmet | Damnation Cowl, Wicker Tiara | 25% Energy Shield, +95 Accuracy, +6% Cold Resistance, 10% Rarity |
+| Body | Torment Veil, Pathfinder Coat | 13% Evasion, +9 Life, Thorns, +12 Dexterity; 1 open socket |
+| Gloves | Northpaw (unique) | Adds 4 to 10 Physical to Attacks; base Critical Hit Chance 7%; Lesser Glacial Rune; 1 open socket |
+| Boots | Ghoul Trail, Lattice Sandals | 15% Movement Speed, +33 Mana; 1 open socket |
+| Amulet | Storm Charm, Amber Amulet | +24 Life, 10% Energy Shield, 8% Rarity, +1 Minion Skills (unused) |
+| Rings | two Iron Rings | Physical damage to Attacks, +7 Intelligence, Life Regeneration |
+| Belt | Linen Belt | +21 Armour, +8 Strength |
+
+## Current problems
+
+1. **No Fire or Lightning Resistance.** Rings, amulet and belt carry no resistance at all, and four rune sockets are empty (weapon 1, weapon 2 aside: body, gloves, boots).
+2. **Weak daggers.** The main hand is an item level 8 base at character level 21. Poison deals 20% of the Hit's Physical and Chaos damage per second ([poison](../knowledge/poison.md)), so the dagger's Physical damage sets Poison damage. The Fire and Lightning rolls on Eagle Skewer add nothing to Poison.
+3. **Spirit.** Ghost Dance and Plague Bearer cost 30 Spirit each in the engine's gem data. The import shows 1 Spirit because it doesn't carry campaign Spirit rewards. Check in game that both are actually on.
+4. **13 of 24 passive points sit off the poison plan.** The engine's prune check: the Essence of the Storm and Shimmering branch (11 points) gives 0% Dagger Stab DPS and 1% EHP; Mystic Stance (2 points) gives nothing and is a dead end. Low Tolerance and Crippling Toxins from the campaign route aren't allocated. Limit: the engine ranks by Dagger Stab hit damage and can't score Poison Magnitude, so this is a lead, not a measured gain.
+5. **Life is low** at 361, with 149 Energy Shield that Poison bypasses.
+
+## Decision log
+
+- 2026-12-13: Imported at level 21 from the poe.ninja profile page. First diagnosis written above. No changes applied yet.
