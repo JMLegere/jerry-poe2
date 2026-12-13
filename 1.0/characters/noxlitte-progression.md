@@ -4,20 +4,24 @@ Patch 1.0.0. Written 2026-12-13, revised the same day after researching what a g
 
 **Status: draft. Poison damage is not simulated.** The engine has no skill templates for Viper Strike, Cobra Lash or Viper's Bite, so no stage carries a damage number. Passive point counts, node text and Life floors come from the engine and its 1.0 tree data. Monster numbers come from PoE2DB. Anything marked **test** needs checking in game.
 
-## Goal of each act
+## Bosses and challenges of each act
 
-One goal per stage. Everything else in that stage's rows serves it.
+What the build has to beat, from [act-bosses-and-challenges](../knowledge/act-bosses-and-challenges.md) (full boss tables there). Damage types are read from each boss's skills on PoE2DB: they show which types a boss has, not how much of each.
 
-| Stage | Goal | Done when |
-| --- | --- | --- |
-| Act 1 (done) | Get the poison loop running: Viper Strike to Poison, Shroud to escape. | Count Ogham dead with Cold Resistance at 30% or more. |
-| Act 2 | Become a poison build. Move the passive points onto Poison Magnitude, take Lethal Venom, and keep the dagger ahead of monster Life, which rises 5 times here. | Low Tolerance, Crippling Toxins and Leeching Toxins owned; Lethal Venom taken; Cobra Lash in use for clear. |
-| Act 3 | Build the boss loop and the first defences. Viper's Bite turns Poison into stacking Necrotic Poison; Into the Shadows and the first Deflection passives start the defence. | Viper's Bite in use; second Spirit gem on; each resistance at 40% or more. |
-| Act 4 | Make the defence real. Cap all three resistances and get Deflection working as a second layer. Try Eclipse to keep Ambush up. | 75% in all three; The Soul Meridian owned; Ambush uptime tested. |
-| Act 5 | Hold what you have while the penalty drops twice (-40, then -50), and add Guard from Cloak of Darkness. | Still at 75% at area level 60; Chaos Resistance above 0%. |
-| Act 6 | Arrive ready for maps: resistances with spare for -60, a dagger bought for maps, Life on every slot. | 75% holds at -60; Staunch Deflection owned. |
-| Maps tier 1 to 10 | Keep kill speed as monster Life doubles, and finish the Deflection set. | The Wild Cat owned; jewel socketed; new dagger by tier 6. |
-| Maps tier 11 to 16 | Add the last damage step for bosses: Withered from Blighted Blade on reliable Ambush. Overcap resistances against Exposure. | Blighted Blade owned; resistances near 105%. |
+| Act | Bosses to beat (what they hit with) | Other challenges | What noxlitte needs for it |
+| --- | --- | --- | --- |
+| 1 (done) | Count Geonor, act boss: Cold, Freeze. Before him: Draven, The Executioner, Candlemass (Fire); The Devourer, The King in the Mists (Chaos); Lachlann (Cold) | First weapon swap; learning to dodge | Done |
+| 2 (now) | **Jamanra, the Abomination**, act boss: Lightning, Shock. Rudja, Balbala, Azarian, Zalmarath, Tor Gul: Fire. Kabala: Physical, Bleed. Rathbreaker, Ekbab: Physical | **Trial of the Sekhemas** (first ascendancy): Honour drops when you take damage, and a melee character takes more hits. Monster Life rises 5 times. Penalty -10 | Fire Resistance now, Lightning before the Dreadnought. A current dagger. For the trial: kill from range with Cobra Lash or Ethereal Knives where you can, and keep Shroud for escapes |
+| 3 | **Doryani** with Doryani's Triumph, act boss: Lightning and Fire, the Triumph adds Cold. Blackjaw, Ignagduk, Mektul, Ketzuli, The Queen of Filth: Fire. Zicoatl: Lightning. Xyclucian, the Chimera: every type. Viper Napuatzi: mostly Physical | **Trial of Chaos** (ascendancy points 3 and 4): several encounters and a random boss. Monster Life rises 2.5 times. Penalty -20 | Fire at 40% or more before Blackjaw and Ignagduk (Maxroll flags Ignagduk below 30 to 40%). Lightning and some Cold for Doryani. Viper's Bite for long boss fights |
+| 4 | **Tavakai, the Chieftain**, act boss: Physical, Maim. The Blind Beast, Krutog, Benedictus: Lightning. Captain Hartlin: Fire. The Prisoner, Diamora: Cold, Freeze. **Yama the White: Chaos only.** Great White One, Scourge of the Skies: Physical, Bleed | Islands in any order. Penalty -30. Every element appears | All three resistances capped. Chaos Resistance before Yama. Evasion and Deflection for Tavakai and the Bleed bosses: resistances don't help there |
+| 5 | **Lumerius, the Saviour**, act boss: Lightning, Physical, Fire. Odyg, Thrax, Phanos, Armando, Caelus: Fire. Magnus: Cold. Ursea, Siro: Physical, Bleed. The Vermin Lord, The Profane Colossus, Paulius: Physical. Nero: Physical, Lightning, Fire | Penalty drops twice (-40, then -50 at area level 60). No guide covers this act yet | Resistances re-capped twice. More Evasion and Life for seven Physical bosses |
+| 6 | **The Beast**, final boss: Physical first, then Fire, Cold, Lightning; Corrupted Blood. Asala: Cold. Doryani, the Prodigium: Lightning, Fire. Tavakai, the Ngakuramakoi and Oriana: Physical | Four dream bosses, then the final boss. Maps follow at penalty -60. No guide covers this act yet | All three capped with spare. The strongest Physical defence the build has: Deflection set, current Evasion bases, Life on every slot |
+
+Three patterns across the acts:
+
+- **Fire then Lightning.** Fire is the commonest boss element in Acts 2, 3 and 5; the act boss is Lightning in all three.
+- **Physical bosses take over late.** From Act 4 the act bosses are mainly Physical (Tavakai, then The Beast). That is the case for the Deflection passives arriving in Acts 3 to 6.
+- **Bosses are single targets with a lot of Life.** A Poison build wins those with stacked Necrotic Poison, so the boss loop (Viper's Bite, then Withered) matters more each act.
 
 ## What a good build does at every stage
 
