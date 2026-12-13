@@ -59,3 +59,4 @@ The engine import kept only Dagger Stab, Ghost Dance, Contagion, Plague Bearer a
 
 - 2026-12-13: Imported at level 21 from the poe.ninja profile page. First diagnosis written above. No changes applied yet.
 - 2026-12-13: Wrote the act and map tier progression plan. Passive order changed from the campaign draft: refund 13 points, deflection notables added, Poison Duration left out.
+- 2026-12-13: Researched what a good build needs at each act ([campaign-benchmarks](../knowledge/campaign-benchmarks.md)) and revised the progression plan with per-stage Evasion, Accuracy, Life and gear targets.

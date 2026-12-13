@@ -1,92 +1,98 @@
 # noxlitte: build at each act and map tier
 
-Patch 1.0.0. Written 2026-12-13. Character: [noxlitte](noxlitte.md), Shadow going Assassin, poison daggers. It replaces the passive order in [noxious-edgelord-campaign.md](noxious-edgelord-campaign.md); the gem and ascendancy reasoning there still holds.
+Patch 1.0.0. Written 2026-12-13, revised the same day after researching what a good build needs at each act: [campaign-benchmarks](../knowledge/campaign-benchmarks.md). Character: [noxlitte](noxlitte.md), Shadow going Assassin, poison daggers. It replaces the passive order in [noxious-edgelord-campaign.md](noxious-edgelord-campaign.md); the gem and ascendancy reasoning there still holds.
 
-**Status: draft. Poison damage is not simulated.** The engine has no skill templates for Viper Strike, Cobra Lash or Viper's Bite, so nothing here carries a damage number. Passive point counts, node text and the Life figures come from the engine and its 1.0 tree data. Anything marked **test** needs checking in game.
+**Status: draft. Poison damage is not simulated.** The engine has no skill templates for Viper Strike, Cobra Lash or Viper's Bite, so no stage carries a damage number. Passive point counts, node text and Life floors come from the engine and its 1.0 tree data. Monster numbers come from PoE2DB. Anything marked **test** needs checking in game.
 
-## What decides each stage
+## What a good build does at every stage
 
-- **Poison damage comes from the dagger hit.** Poison deals 20% of the Hit's Physical and Chaos damage per second ([poison](../knowledge/poison.md)). Flat Physical or Chaos damage on the dagger moves it most. Fire, Cold and Lightning damage add nothing to Poison.
-- **Resistance penalty grows with area level** (PoE2DB, Waystones page, "Level Resist Penalty"):
+From the research note. Each act asks for the same four things, at a higher number:
 
-  | Area level | 1 | 16 | 33 | 45 | 54 | 60 | 65 |
-  | --- | --- | --- | --- | --- | --- | --- | --- |
-  | Penalty | 0 | -10 | -20 | -30 | -40 | -50 | -60 |
+1. **Damage multiplies with monster Life.** Monster Life rises 5 times across Act 2, 2.5 times across Act 3, then 1.8, 1.6 and 1.3 times, then 4.7 times again from map tier 1 to tier 16 (PoE2DB). For an attack build the weapon is the first lever (Maxroll), and for Poison it is the only base: Poison deals 20% of the Hit's Physical and Chaos damage per second ([poison](../knowledge/poison.md)).
+2. **Resistances track the penalty.** -10 from area level 16, -20 from 33, -30 from 45, -40 from 54, -50 from 60, -60 from 65 (PoE2DB). Maxroll: at least 40% each in the campaign, capped from Act 4.
+3. **Avoidance is rebuilt every act.** Monster Accuracy rises about 7 times from the end of Act 2 to tier 16, so the same Evasion Rating evades less each act (PoE2 Wiki formula).
+4. **Life can't carry the defence alone.** Monster damage at the end of Act 6 is 3.2 times its Act 2 value; Life from levels grows about 12 per level in the engine.
 
-  To sit at the 75% cap you need 75 plus the penalty from gear, quests and passives: 85 in Act 2, 95 in Act 3, 105 in Act 4, 115 in Act 5, 125 in Act 6 and 135 in maps, for each element.
-- **Life comes from level and gear.** The plan's passives give little Life. The "Life floor" column below is the engine's Life at that level and tree while still wearing today's level 21 gear, so real Life is that plus whatever newer gear adds.
-- **Deflection is the planned defence.** By the first maps the tree turns 41% of Evasion Rating into Deflection Rating (8 + 5 + 8 + 8 + 12 from the five notables below), so Evasion on body, helmet, gloves and boots feeds two layers. [deflection](../knowledge/deflection.md)
+### Targets per stage
+
+"Life to keep pace" is the Life that holds today's ratio of Life to monster damage (361 Life against level 21 monsters). It is a pacing reference, not a sourced threshold. "Life floor" is the engine's Life at that level and tree while still wearing today's level 21 gear. The gap between the two has to come from gear Life and from the other layers.
+
+| Stage | Area level | Monster Life vs now | Evasion for 25% evade | Accuracy to never miss | Life to keep pace | Life floor |
+| --- | --- | --- | --- | --- | --- | --- |
+| Now | 21 | 1x | 332 (you have 316, 23.6%) | 202 | 361 | 361 |
+| Act 2 end | 32 | 2.5x | 594 | 320 | 600 | 493 |
+| Act 3 end | 44 | 6.2x | 1041 | 470 | 961 | 657 |
+| Act 4 end | 53 | 11.2x | 1529 | 599 | 1320 | 765 |
+| Act 5 end | 60 | 17.5x | 2032 | 710 | 1665 | 849 |
+| Act 6 end | 64 | 22.5x | 2381 | 778 | 1892 | 909 |
+| Map tier 5 | 69 | 32x | 2889 | 868 | 2210 | 993 |
+| Map tier 10 | 74 | 54x | 3494 | 964 | 2571 | 1089 |
+| Map tier 15 | 79 | 90x | 4207 | 1065 | 2980 | 1185 |
+| Map tier 16 | 80 | 113x | 4365 | 1086 | 3068 | 1233 |
+
+Read the Life columns together: by the end of Act 3 the pace asks for 300 more Life than the floor, and by maps over 1000 more. Gear Life closes part of that. The rest is why this plan buys Deflection, keeps Evasion bases current and caps resistances early.
 
 ## Do now (level 21, Act 2)
 
 1. Refund 13 points: the Essence of the Storm branch, Shimmering and Mystic Stance. Keep Step Like Mist, Flow Like Water, Mindful Awareness and Flow State.
 2. Spend 10 of them to reach **Low Tolerance** (60% increased Poison Magnitude against targets that are not Poisoned). Put the other 3 toward Crippling Toxins.
-3. Put resistance runes in the open sockets on body, gloves and boots, and swap the item level 8 main-hand dagger.
+3. Replace the item level 8 main-hand dagger. Monster Life is already 2 times its Act 1 value and reaches 5 times by the end of this act.
+4. Fire and Lightning Resistance first (Act 2's main elements, Maxroll): runes in the open sockets on body, gloves and boots, and a Topaz or Ruby Ring.
+5. Check Spirit. The campaign gives +30 in Act 1 and the next +30 in Act 3 (Maxroll), so with 30 Spirit only one of Ghost Dance and Plague Bearer can be on. A Spirit amulet is sold from level 30.
 
 ## Campaign
 
-Act level ranges are the lowest and highest area levels on PoE2DB's act pages. Passive points per stage assume 4 quest points per act (the engine's cap of 123 points is 99 from levels plus 24 from quests; noxlitte had 4 at level 21). **Test:** the real split per act.
+Area levels are from PoE2DB's act pages. Quest passive points: 4 per act in Acts 1 to 3 (Maxroll, cross-checked); Acts 4 to 6 assumed 4 each, since the engine's cap is 99 from levels plus 24 from quests. **Test** the later acts.
 
-| Stage | Area levels | Your level | Passive points | Notables to own by the end | Ascendancy | Life floor |
-| --- | --- | --- | --- | --- | --- | --- |
-| Act 1 | 1 to 15 | 15 | about 18 | (done) | none | |
-| Act 2 | 16 to 32 | 32 | about 39 | Low Tolerance, Crippling Toxins, Leeching Toxins, First Teachings of the Keeper | Poison Damage, **Lethal Venom** | 493 |
-| Act 3 | 33 to 44 | 44 | about 55 | Infused Flesh, Vile Wounds, Enhanced Reflexes | Reduced Enemy Detection Range, **Into the Shadows** | 657 |
-| Act 4 | 45 to 53 | 53 | about 68 | The Soul Meridian | | 765 |
-| Act 5 | 54 to 60 | 60 | about 79 | Fast Acting Toxins | | 849 |
-| Act 6 | 61 to 64 | 65 | about 88 | Staunch Deflection | Critical Hits against Unique Targets, **Reaper's Touch** | 909 |
-
-When each trial opens in 1.0 was not confirmed from PoE2DB; the table assumes the first in Act 2, the second in Act 3 and the third near the end of the campaign. **Test.**
+| Stage | Area levels | Passive points | Notables to own by the end | Ascendancy | Collect |
+| --- | --- | --- | --- | --- | --- |
+| Act 1 | 1 to 15 | about 18 | (done) | | +10% Cold Resistance, +4 passives, +30 Spirit, +20 Life |
+| Act 2 | 16 to 32 | about 39 | Low Tolerance, Crippling Toxins, Leeching Toxins, First Teachings of the Keeper | Trial of the Sekhemas: Poison Damage, **Lethal Venom** | +2 passives (Kabala), +10% Lightning Resistance (Sisters of Garukhan), Relic Altar choice, Final Letter |
+| Act 3 | 33 to 44 | about 55 | Infused Flesh, Vile Wounds, Enhanced Reflexes | Trial of Chaos: Reduced Enemy Detection Range, **Into the Shadows** | +10% Fire Resistance (Blackjaw), +30 Spirit (Ignagduk), +2 passives (Sacrificial Heart), Venom Crypts choice |
+| Act 4 | 45 to 53 | about 68 | The Soul Meridian | | Kaimana's defence choice: either 30% increased Armour, Evasion and Energy Shield, or a set that includes Deflection Rating equal to 12% of Evasion. **Test** both in the engine when you get there. Resistance tests in the Halls of the Dead. |
+| Act 5 | 54 to 60 | about 79 | Fast Acting Toxins | | Not documented yet |
+| Act 6 | 61 to 64 | about 88 | Staunch Deflection | Critical Hits against Unique Targets, **Reaper's Touch** (when points 5 and 6 open; timing unconfirmed) | Not documented yet |
 
 ### Skills and supports by act
 
-Gem availability follows the Uncut Skill Gem levels that PoE2DB lists as quest rewards (level 5 by the end of Act 1, 7 in Act 2, 11 in Act 3, 12 and 13 in Act 4, 14 in Act 5) and the gem tiers in [shadow-dagger-skills](../knowledge/shadow-dagger-skills.md).
+Gem availability follows the Uncut Skill Gem levels PoE2DB lists as quest rewards (level 5 by the end of Act 1, 7 in Act 2, 11 in Act 3, 12 and 13 in Act 4, 14 in Act 5) and the gem tiers in [shadow-dagger-skills](../knowledge/shadow-dagger-skills.md).
 
 | Act | Add | Change |
 | --- | --- | --- |
 | 2 | Cobra Lash (tier 5) for ranged clear and to turn Poison into Necrotic Poison | After Lethal Venom, take Escalating Poison off Viper Strike: a target then holds one regular Poison, so extra-Poison effects do nothing for it (derived from the node text, untested). Put Deadly Poison I there. |
-| 3 | Viper's Bite (tier 9) for bosses. Herald of Plague (Spirit tier 8) once Spirit allows three reservations | Deadly Poison II replaces Deadly Poison I. Chaos Attunement on the main poison skill. |
+| 3 | Viper's Bite (tier 9) for bosses. Second Spirit gem after Ignagduk's +30 | Deadly Poison II replaces Deadly Poison I. Chaos Attunement on the main poison skill. |
 | 4 | Eclipse (tier 13): all Attacks count as from Stealth while Darkness lasts | Dark Torture on a melee skill if Darkness is spare. |
-| 5 | Cloak of Darkness (Spirit tier 14): Darkness to Guard | Drop the Spirit gem that does least. |
+| 5 | Cloak of Darkness (Spirit tier 14): Darkness to Guard | Herald of Plague as a third Spirit gem only if Spirit reaches 90. |
 | 6 | Nothing new | Raise the main gems with the highest Uncut gems you find. |
 
-Skills to stop levelling: Dagger Stab once Viper Strike carries single target, and Contagion, Shrapnel Trap and Thorns unless you use them every fight. Fewer skills leaves support gems and attention for the poison loop.
+Skills to stop levelling: Dagger Stab once Viper Strike carries single target, and Contagion, Shrapnel Trap and Thorns unless you use them every fight.
 
 ### Gear by act
 
-| Act | Resistance shown in game, each element | Dagger | Other |
-| --- | --- | --- | --- |
-| 2 | above 0% (needs 10 from gear and quests) | Highest flat Physical you can find; item level near your level | Runes in every open socket. Check Spirit covers Ghost Dance and Plague Bearer (30 each). |
-| 3 | 30% or more | Add flat Chaos if offered | Life on body, helmet and belt. Evasion bases. |
-| 4 | 50% or more | Replace again | Start looking for "Gain Deflection Rating equal to X% of Evasion Rating" on gear. |
-| 5 | 60% or more | Replace again | Chaos Resistance above 0%. |
-| 6 | 75% | Best Physical dagger you can afford before maps | Life on every armour and jewellery slot that can roll it. |
+Breakpoint levels are Maxroll's for 1.0. The Evasion and Accuracy numbers repeat the targets table.
 
-The resistance steps for Acts 2 to 5 are my pacing, not a sourced threshold. The cap and the penalties are sourced.
+| Act | Dagger | Resistances shown in game | Defence | Breakpoints |
+| --- | --- | --- | --- | --- |
+| 2 | Replace at least twice. Highest flat Physical; flat Physical on rings and gloves too. | Fire and Lightning toward 40%; Cold above 0% | Evasion near 600. Life on body and belt. | 15% Movement Speed boots (you have them), Topaz Ring 16, flasks 23 and 30, +1 Charm slot belt 23, Spirit amulet 30 |
+| 3 | Replace for the 2.5 times Life step. Add flat Chaos if offered. | 40% or more each; Fire high for the act's Fire boss | Evasion near 1000. Accuracy 470. | 20% boots 33, Prismatic Ring 35, flask 40 |
+| 4 | Replace again | 75% in all three | Evasion near 1500. Deflection from the tree working. | 25% boots 46, flask 50 |
+| 5 | Replace again | 75% through penalty -40 and -50 | Evasion near 2000. Chaos Resistance above 0%. | Flask 60 |
+| 6 | Best Physical dagger you can afford before maps | 75% with spare for -60 | Evasion near 2400. Life on every slot that can roll it. | Fine Belt 62 |
 
 ## Maps
 
-Waystone tier sets area level: tier 1 is 65, each tier adds one, tier 16 is 80 (PoE2DB, Waystones page). Citadels need tier 15 or higher. The penalty stays at -60 from level 65.
+Waystone tier sets area level: tier 1 is 65, each tier adds one, tier 16 is 80 (PoE2DB). Citadels need tier 15 or higher. The penalty stays at -60.
 
-| Tiers | Area level | Your level | Passive points | Passives to add | Ascendancy | Life floor |
-| --- | --- | --- | --- | --- | --- | --- |
-| 1 to 5 | 65 to 69 | about 72 | about 95 | The Wild Cat | | 993 |
-| 6 to 10 | 70 to 74 | about 80 | about 103 | Jewel socket near Conservative Casting, Wasting | Movement Speed while Stealthed, **Dark Fortune** | 1089 |
-| 11 to 15 | 75 to 79 | about 88 | about 111 | Intense Dose, start toward Blighted Blade | | 1185 |
-| 16 | 80 | about 92 | about 115 | Blighted Blade, then Trained Deflection | | 1233 |
+| Tiers | Area level | Passive points | Passives to add | Ascendancy | Gear check before moving up |
+| --- | --- | --- | --- | --- | --- |
+| 1 to 5 | 65 to 69 | about 95 | The Wild Cat | | 75% in all three elements. Chaos Resistance above 0%. A dagger bought for maps. Evasion near 2900. |
+| 6 to 10 | 70 to 74 | about 103 | Jewel socket near Conservative Casting, Wasting | Movement Speed while Stealthed, **Dark Fortune** (timing unconfirmed) | Monster Life is 1.7 times tier 5: new dagger. Life on every slot. A jewel in the socket. Evasion near 3500. Extra waystone modifiers start at level 70. |
+| 11 to 15 | 75 to 79 | about 111 | Intense Dose, start toward Blighted Blade | | Monster Life 1.7 times again. Resistances toward 105%, because Exposure applies -30% (GGG 1.0.0 notes). Chaos Resistance well above 0%: Poison and Chaos damage skip Energy Shield. Evasion near 4200. |
+| 16 | 80 | about 115 | Blighted Blade, then Trained Deflection | | Top-tier flat Physical dagger. Reliable Ambush so Blighted Blade applies Withered. |
 
-"Your level" per tier band is a pacing guess. The fourth trial's timing in 1.0 is also unconfirmed.
+Passive points per band assume levels of about 72, 80, 88 and 92; that pacing is a guess.
 
-### Gear by tier band
-
-| Tiers | Gear check before moving up |
-| --- | --- |
-| 1 to 5 | All three elemental resistances at 75%. Chaos Resistance above 0%. A dagger bought for maps, not the campaign one. |
-| 6 to 10 | Some waystone modifiers only appear in level 70+ areas (PoE2DB). Life on every slot. A jewel in the new socket. Deflection Rating from gear. |
-| 11 to 15 | More modifiers appear in level 75+ areas. Overcap elemental resistances toward 105%, because Exposure now applies -30% (GGG 1.0.0 notes). Chaos Resistance well above 0%, since Poison and Chaos damage skip Energy Shield. |
-| 16 | Dagger with top-tier flat Physical. Reliable Ambush (Eclipse, Shroud or Into the Shadows) so Blighted Blade applies Withered. |
-
-**Blighted Blade** gives a 50% chance to Wither on Hit with Ambushing dagger skills. PoE2DB: Withered applies 5% increased Damage over Time taken, up to 10 times. That is up to 50% more Poison damage taken on a boss if Ambush stays up. **Test** Ambush uptime in Act 4 with Eclipse; if it holds, take Blighted Blade right after Staunch Deflection instead of at tier 16.
+**Blighted Blade** gives a 50% chance to Wither on Hit with Ambushing dagger skills. PoE2DB: Withered applies 5% increased Damage over Time taken, up to 10 times. Maps are where monster Life outruns everything else, so this is the plan's main late damage step. **Test** Ambush uptime in Act 4 with Eclipse; if it holds, take Blighted Blade right after Staunch Deflection instead of at tier 16.
 
 ## Passive order
 
@@ -112,6 +118,8 @@ Cumulative points after the refund, from a shortest-path plan on the engine's 1.
 | 113 | Blighted Blade | 50% chance to Wither on Hit with Ambushing dagger skills |
 | 120 | Trained Deflection | Prevent +6% of damage from Deflected Hits |
 
+The tree turns 41% of Evasion Rating into Deflection Rating by the first maps (8 + 5 + 8 + 8 + 12 from the notables), or 53% if Kaimana's Deflection option wins the test. [deflection](../knowledge/deflection.md)
+
 Left out on purpose:
 
 - **Poison Duration** (Lasting Toxins, Infused Edge). Under Lethal Venom a target holds one regular Poison, so a longer Poison doesn't add damage per second and delays the 50% chance to return as Necrotic Poison. Derived from the node text. **Test** with Viper's Bite, which refreshes duration.
@@ -120,18 +128,21 @@ Left out on purpose:
 
 The full level 92 tree with today's gear: [noxlitte-plan-level-92.pob.txt](noxlitte-plan-level-92.pob.txt) (paste into Path of Building) or `bin/pob2 load --file 1.0/characters/noxlitte-plan-level-92.xml`. The engine labels it "Shadow / None" but counts the 8 Assassin points.
 
+## What the research changed
+
+- The passive tree has few early damage steps to match Act 2's and Act 3's Life growth, so the dagger carries those acts. The plan now says how often to replace it.
+- Evasion and Accuracy have numbers per act, from the hit formula and monster stats.
+- Spirit timing: two 30-Spirit gems only after Act 3 or with a Spirit amulet.
+- Kaimana's Act 4 choice may add a sixth Deflection source.
+- Trial timing for ascendancy points 1 to 4 is now sourced (Act 2 and Act 3).
+
 ## Limits
 
-- No damage numbers at any stage; the order rests on node text and the poison mechanics note.
-- Life floors assume level 21 gear and move with every gear change.
-- Not confirmed for 1.0: when each trial opens, how many quest passive points each act gives, Spirit and resistance quest rewards in Acts 5 and 6.
-- No sourced Life or Evasion thresholds per map tier. A survey of level-matched Assassins on poe.ninja could supply evidence.
+- No damage numbers at any stage. Whether the poison loop keeps pace with monster Life in maps is untested.
+- "Life to keep pace" and the Evasion targets are derived from normal-monster base stats. Bosses and Rares sit higher.
+- Not confirmed for 1.0: permanent rewards and boss damage types in Acts 5 and 6, quest passive points in Acts 4 to 6, when ascendancy points 5 to 8 open.
+- No sourced Life or effective-health threshold per map tier.
 
 ## Sources
 
-- PoE2DB Waystones (tier to area level, resistance penalty, level 70+ and 75+ modifiers): https://poe2db.tw/us/Waystones
-- PoE2DB act pages (area levels): https://poe2db.tw/us/Act_1 to https://poe2db.tw/us/Act_6
-- PoE2DB Quest (Uncut Skill Gem rewards per act): https://poe2db.tw/us/Quest
-- PoE2DB Withered: https://poe2db.tw/us/Withered
-- GGG 1.0.0 patch notes (Exposure -30%): https://pathofexile2.com/community/post/683
-- Engine: pob2 with PoB2 0.25.0 plus upstream dev data d6633d6; tree from `TreeData/1_0/tree.lua`. Fetched 2026-12-13.
+Listed in [campaign-benchmarks](../knowledge/campaign-benchmarks.md): PoE2DB Monster, Waystones, act and Quest pages, PoE2 Wiki Accuracy and Evasion, Maxroll's 1.0 leveling, survival and defence guides, GGG 1.0.0 notes. PoE2DB Withered: https://poe2db.tw/us/Withered. Engine: pob2 with PoB2 0.25.0 plus upstream dev data d6633d6; tree from `TreeData/1_0/tree.lua`. Fetched 2026-12-13.
