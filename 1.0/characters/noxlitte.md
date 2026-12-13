@@ -62,6 +62,19 @@ pob2 can't simulate the 1.0 Shadow skills, so damage came from SolvedExile's pla
 
 SolvedExile's Life and maximum-hit figures for this build match pob2's exactly.
 
+#### Main-hand dagger test (SolvedExile, 2026-12-13)
+
+Viper Strike level 5 with Escalating Poison, everything else as imported. Each test dagger has no quality and no rune; Eagle Skewer keeps its Lesser Iron Rune.
+
+| Main hand | Off hand | Skill DPS | Poison DPS | Damage per poison | Hit chance |
+| --- | --- | --- | --- | --- | --- |
+| Eagle Skewer (Crone Knife: adds 7-12 Physical, Fire, Lightning) | Polished Moon Dagger | 69 | 42.2 | 148.7 | 72% |
+| Moon Dagger: 99% increased Physical Damage, +61 Accuracy, 26% Critical Hit Chance | Polished Moon Dagger | 74 | 49.7 | 175.2 | 74% |
+| Skinning Knife: 16% increased Physical Damage, adds 7-11 Physical, +93 Accuracy | Polished Moon Dagger | 74 | 49.8 | 175.9 | 76% |
+| Same Skinning Knife | none | 81 | 63.0 | 221.9 | 79% |
+
+Control: removing Eagle Skewer's Fire and Lightning mods left its Poison unchanged (148.7), so SolvedExile counts only Physical and Chaos toward Poison, as PoE2DB says.
+
 ## Current problems
 
 1. **No Fire or Lightning Resistance.** Rings, amulet and belt carry no resistance at all, and four rune sockets are empty (weapon 1, weapon 2 aside: body, gloves, boots).
@@ -80,3 +93,4 @@ SolvedExile's Life and maximum-hit figures for this build match pob2's exactly.
 - 2026-12-13: Researched what a good build needs at each act ([campaign-benchmarks](../knowledge/campaign-benchmarks.md)) and revised the progression plan with per-stage Evasion, Accuracy, Life and gear targets.
 - 2026-12-13: Built the challenge-requirements dataset (`1.0/data/`) and checked noxlitte's level 21 stats against Acts 2 and 3. Kill-time and survival standards set by Jeremy.
 - 2026-12-13: Damage from SolvedExile (Jeremy chose to paste noxlitte's code there): Viper Strike 69 DPS.
+- 2026-12-13: Tested two main-hand daggers and one-dagger play in SolvedExile (table above).
