@@ -17,6 +17,21 @@ What the build has to beat, from [act-bosses-and-challenges](../knowledge/act-bo
 | 5 | **Lumerius, the Saviour**, act boss: Lightning, Physical, Fire. Odyg, Thrax, Phanos, Armando, Caelus: Fire. Magnus: Cold. Ursea, Siro: Physical, Bleed. The Vermin Lord, The Profane Colossus, Paulius: Physical. Nero: Physical, Lightning, Fire | Penalty drops twice (-40, then -50 at area level 60). No guide covers this act yet | Resistances re-capped twice. More Evasion and Life for seven Physical bosses |
 | 6 | **The Beast**, final boss: Physical first, then Fire, Cold, Lightning; Corrupted Blood. Asala: Cold. Doryani, the Prodigium: Lightning, Fire. Tavakai, the Ngakuramakoi and Oriana: Physical | Four dream bosses, then the final boss. Maps follow at penalty -60. No guide covers this act yet | All three capped with spare. The strongest Physical defence the build has: Deflection set, current Evasion bases, Life on every slot |
 
+### Clearing: blue and gold monsters and packs
+
+From the same note. Rarity adds Life, not damage: a blue (Magic) monster has 2.48 times a normal monster's Life, a gold (Rare) one 8 times plus modifiers (PoE2DB). Pack sizes are not in the data.
+
+| Act | Blue / gold Life at act end | Packs (elements; heavy monsters) | What noxlitte needs for it |
+| --- | --- | --- | --- |
+| 1 (done) | 332 / 1072 | Chaos cultists in Freythorn; Lightning Wraiths; Gargoyle Demon at 405% damage | Done |
+| 2 (now) | 1694 / 5464 | Lightning: Lost Men Zealots. Fire: Risen Magi, Tale-women, Mar Acolytes. Archers and Impalers behind melee; Plaguebringers explode. Heavy: Drudge Osseodon 275%, Rotting Hulk 250% | A way to kill at range and through a pack: Cobra Lash chaining, Bursting Plague on kills. Shroud to drop pack aggro. A gold monster here has 5464 Life or more, so Viper Strike's Poison must be worth using on one target |
+| 3 | 4228 / 13640 | Fire casters and archers (Azak Shaman, Vaal archers) with Physical bruisers at 200 to 250% | Fire Resistance for the back line, Evasion for the front. Poison spread on kill for large packs; Viper's Bite for gold monsters |
+| 4 | 7693 / 24816 | Cold packs appear (Ancestral Channeler, Searot Sniper, Brine Maiden); Lightning (Shaman Kin); each island a different element | All three resistances capped. A Thawing Charm (you have one) for Cold packs |
+| 5 | 11988 / 38672 | Lightning: Twilight Order and Zealous packs. The Forgotten family: up to 438% Life | Lightning capped through both penalty drops. Enough single-target for a 169,000 Life gold Forgotten Mauler |
+| 6 | 15383 / 49624 | Almost every named monster above 250% damage; Tangible Impulse at 619% Life | Deflection and Evasion current, since most of it is Physical. Boss-level single target for gold monsters |
+
+Gold-monster modifiers that hurt this build most (PoE2DB text): **Chaos Resistant** (+50%; Poison is Chaos damage), **Regenerates Life** (2% per second), **Periodic Invulnerability Aura**, **Damage Taken From Minions First**, and **Accurate** (200% increased Accuracy, which cuts the evade chance). On a Chaos Resistant gold monster, Withered and more Poison stacks are the answer; skipping it is also fine.
+
 Three patterns across the acts:
 
 - **Fire then Lightning.** Fire is the commonest boss element in Acts 2, 3 and 5; the act boss is Lightning in all three.

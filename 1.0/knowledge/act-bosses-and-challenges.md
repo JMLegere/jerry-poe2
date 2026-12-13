@@ -123,6 +123,59 @@ New in 1.0; PoE2DB data only.
 
 Challenges: four dream bosses, one per earlier theme, then a final boss that is mostly Physical with all three elements. Maps follow at penalty -60.
 
+## Clearing: Magic (blue) and Rare (gold) monsters and packs
+
+### What rarity changes (PoE2DB, Monster page)
+
+| | Magic (blue) | Rare (gold) | Unique boss, for scale |
+| --- | --- | --- | --- |
+| Life | 2.48 times a normal monster (+148%) | 8 times (+700%) | 29 times (+2800%) |
+| Damage from rarity | no change | no change | 35% less |
+| Movement Speed | no change | +10% | |
+| Slow, Curse and Exposure effect on it | 15% less | 30% less | 50% less |
+| Stun (poise threshold) | +26% | +125% | +500% |
+| Modifiers | | Rolls from PoE2DB's rare-modifier list | |
+
+So a blue or gold monster doesn't hit harder for being blue or gold. It lives longer, and a gold one carries modifiers. The danger of a pack is how many hit you at once and how long the gold one in it survives.
+
+Rare modifiers that matter most, with PoE2DB's text. Nearly all can roll from level 1, so every act has them; two arrive later (Prevents Recovery Above 50% from level 14, All Damage Impales from 18).
+
+- **Makes it hit harder or more often:** Extra Fire, Cold, Lightning or Chaos Damage (gain 40% of damage as extra of that type); Hasted (30% Movement, Attack and Cast Speed); Additional Projectiles (4 more); Extra Crits (300% increased Critical Hit Chance); Increased Area of Effect (100% more); Haste Aura and Extra Physical Damage Aura for the pack around it.
+- **Beats avoidance:** Accurate (200% increased Accuracy Rating), which cuts an Evasion build's evade chance sharply.
+- **Makes it last:** Increased Life (50%); Regenerates Life (2% per second); Extra Energy Shield (25% of Life); Periodic Invulnerability Aura; Damage Taken From Minions First (50% of damage goes to its pack first); Reviving Minions; elemental and Chaos Resistant (+50% to that resistance).
+- **Punishes standing still:** Trail of Fire, Ice or Lightning; periodic Fire, Cold or Lightning explosions; Conjures Flamewalls, Ice Prisons or Lightning Storms; Volatile Plants and Crag; Burning Ground on Death; Explodes Nearby Corpses.
+- **Attacks your recovery:** Siphons Flask Charges; Prevents Recovery Above 50%; Always Bleeds; All Damage Ignites; All Damage Chills.
+
+For a Poison build the ones to read first are **Chaos Resistant** (+50%: Poison is Chaos damage), **Regenerates Life**, **Periodic Invulnerability Aura** and **Damage Taken From Minions First**.
+
+### Life of blue and gold monsters at the end of each act
+
+Normal-monster Life at the act's last area level, times the rarity multiplier. "Heaviest named" uses the highest Life multiplier among the monsters PoE2DB names on that act's page; each monster type has its own Damage and Life percentage on PoE2DB's Monster table.
+
+| Act | Area level | Normal | Blue | Gold | Heaviest named monster as a gold |
+| --- | --- | --- | --- | --- | --- |
+| 1 | 15 | 134 | 332 | 1072 | 3216 (Gargoyle Demon, 300% Life, 405% damage) |
+| 2 | 32 | 683 | 1694 | 5464 | 13660 (Rotting Hulk or Drudge Osseodon, 250% Life) |
+| 3 | 44 | 1705 | 4228 | 13640 | 34100 (Filthy First-born or Gold-Melted Sentinel, 250%) |
+| 4 | 53 | 3102 | 7693 | 24816 | 62040 (Bloated Anchorman, 250%) |
+| 5 | 60 | 4834 | 11988 | 38672 | 169383 (Forgotten Mauler, 438% Life) |
+| 6 | 64 | 6203 | 15383 | 49624 | 307173 (Tangible Impulse, 619% Life) |
+
+A gold monster at the end of an act has about as much Life as eight normal monsters, and more than the act boss's opening areas asked for. Gold monsters are the single-target check between bosses.
+
+### Packs by act
+
+Monster types PoE2DB names for each act's areas, with their Damage and Life percentages (100 is a baseline monster) and the element their skills convert to. Pack sizes are not in PoE2DB. Ailment flags are left out here because the page text didn't separate them reliably.
+
+| Act | Elemental packs | Heavy hitters (Damage% / Life%) | Clearing challenge |
+| --- | --- | --- | --- |
+| 1 | Chaos: Cultist Witch and Cultist Archer in Freythorn. Lightning: Lightning Wraith, Runed Knight. Fire: Decrepit Mercenary, Eternal Knight, Dread Servant | Gargoyle Demon 405/300, Eternal Knight 225/225, Scarecrow Beast 225/225, Fungal Proliferator 200/200, Bramble Hulk 200/200 | Small packs; first casters and archers. Chaos packs before most characters have any Chaos Resistance |
+| 2 | Lightning: Lost Men Zealot, Lost Men Necromancer, Adorned Scarab. Fire: Risen Magi, Risen Tale-woman, Mar Acolyte, Risen Arbalest. Cold: Black Scythe Arbalest | Drudge Osseodon 275/250, Rotting Hulk 250/250, Plague Harvester 200/200, Serpent Shaman 200/200, Sun Clan Scavenger 200/200 | Mixed melee and ranged packs: Faridun Impalers and Arbalests shoot while brutes close in. Faridun Plaguebringers explode. Life per monster 5 times Act 1 |
+| 3 | Fire: Azak Shaman, Vaal Skeletal Archer, Undead Vaal Guard, Vaal Embalmed Archer, Azak Stalker. Lightning: Vaal Skeletal Priest | Filthy First-born 250/250, Gold-Melted Sentinel 250/250, Dredge Fiend 225/225, Azak Mauler 225/225, Orok Shaman, River Hag and Quadrilla 200/200 | Large jungle and swamp packs with many 200%+ monsters; Fire from range while Physical bruisers engage |
+| 4 | Cold: Ancestral Channeler, Searot Sniper, Brine Maiden, Quill Crab, Spiked Scuttler. Lightning: Shaman Kin, Skittering Jellycrab, Lost Men Zealot. Fire: Ancestral Hornbearer | Bloated Anchorman 250/250, Blood-fevered Plaguespreader 225/250, Spiked Scuttler 225/225, Pale Abductor 215/215, Shaman Kin 200/200 | Each island has its own element, so one weak resistance is punished somewhere. First act where Cold packs are common |
+| 5 | Lightning: Twilight Order Officer, Zealous Shockwarden, Pillarcrusher, Courser, Excavator. Fire: Callous Mother, Rotting Cannoneer and Grenadier. Chaos: Mycelium Crawler | Forgotten Mauler 250/438, Forgotten Brutaliser 175/306, Forgotten Cloven 143/263, Decrepit Roustabout 250/250, Forgotten Eviscerator 250/250, Fungal Reaver 250/250 | Monsters with far more Life than their level suggests (the Forgotten family). Lightning packs under a penalty that drops twice |
+| 6 | Fire: Unrealised Vision. Lightning: Transcended Thaumaturge. Cold: Jade Spearwoman, Husk of Fervour. Chaos: Remnant of Dogma | Tangible Impulse 275/619, Malformed Fleshmass 314/330, Seraph of Blind Faith 300/300, Unrealised Vision 285/285, Transcended Thaumaturge 285/285, Preserved Warmaster 275/275 | Almost every named monster is above 250% damage. Normal monsters here hit like earlier acts' heavy ones |
+
 ## Across the campaign
 
 - **Fire** is the most common boss element in Acts 1, 2, 3 and 5. **Lightning** is the act-boss element in Acts 2, 3 and 5. **Cold** decides Act 1's last fight and returns with The Prisoner, Magnus and Asala.
