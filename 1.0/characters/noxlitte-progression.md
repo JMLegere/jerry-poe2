@@ -4,6 +4,21 @@ Patch 1.0.0. Written 2026-12-13, revised the same day after researching what a g
 
 **Status: draft. Poison damage is not simulated.** The engine has no skill templates for Viper Strike, Cobra Lash or Viper's Bite, so no stage carries a damage number. Passive point counts, node text and Life floors come from the engine and its 1.0 tree data. Monster numbers come from PoE2DB. Anything marked **test** needs checking in game.
 
+## Goal of each act
+
+One goal per stage. Everything else in that stage's rows serves it.
+
+| Stage | Goal | Done when |
+| --- | --- | --- |
+| Act 1 (done) | Get the poison loop running: Viper Strike to Poison, Shroud to escape. | Count Ogham dead with Cold Resistance at 30% or more. |
+| Act 2 | Become a poison build. Move the passive points onto Poison Magnitude, take Lethal Venom, and keep the dagger ahead of monster Life, which rises 5 times here. | Low Tolerance, Crippling Toxins and Leeching Toxins owned; Lethal Venom taken; Cobra Lash in use for clear. |
+| Act 3 | Build the boss loop and the first defences. Viper's Bite turns Poison into stacking Necrotic Poison; Into the Shadows and the first Deflection passives start the defence. | Viper's Bite in use; second Spirit gem on; each resistance at 40% or more. |
+| Act 4 | Make the defence real. Cap all three resistances and get Deflection working as a second layer. Try Eclipse to keep Ambush up. | 75% in all three; The Soul Meridian owned; Ambush uptime tested. |
+| Act 5 | Hold what you have while the penalty drops twice (-40, then -50), and add Guard from Cloak of Darkness. | Still at 75% at area level 60; Chaos Resistance above 0%. |
+| Act 6 | Arrive ready for maps: resistances with spare for -60, a dagger bought for maps, Life on every slot. | 75% holds at -60; Staunch Deflection owned. |
+| Maps tier 1 to 10 | Keep kill speed as monster Life doubles, and finish the Deflection set. | The Wild Cat owned; jewel socketed; new dagger by tier 6. |
+| Maps tier 11 to 16 | Add the last damage step for bosses: Withered from Blighted Blade on reliable Ambush. Overcap resistances against Exposure. | Blighted Blade owned; resistances near 105%. |
+
 ## What a good build does at every stage
 
 From the research note. Each act asks for the same four things, at a higher number:
