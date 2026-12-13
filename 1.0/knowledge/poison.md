@@ -8,7 +8,8 @@ Patch 1.0.0. Sources: https://poe2db.tw/us/Poison, https://poe2db.tw/us/Necrotic
 - Base Magnitude: Chaos damage per second equal to 20% of the pre-mitigation Physical and Chaos damage of the Hit. So one default Poison deals 80% of that Hit's Physical and Chaos damage over 4 seconds (20% × 4, derived).
 - Damage modifiers don't change Magnitude after it's set. Enemy-side changes to mitigation (such as Shock) do apply; Hit-only modifiers (such as Penetration) don't.
 - Needs an explicit Poison chance; damage alone never poisons.
-- A target can hold a limited number of your Poisons at once. Items and skills add "+1 of your Poisons at the same time" or "Double the number". The default number is not on PoE2DB's Poison, Necrotic Poison or Ailment pages (open question; test in game).
+- A target can hold a limited number of your regular Poisons at once. The default appears to be **one**: a 1.0 guide states "a limit of one poison per target (two from Viper Strike while dual wielding)" (https://guides-factory.com/guides/poe2-assassin-dagger-build, December 2026), and every source of more is worded "+1 of your Poisons at the same time". PoE2DB's Poison, Necrotic Poison and Ailments pages don't state the default. Confidence: medium; check in game by watching the Poison count on a target.
+- Sources of more: Escalating Poison support (+1 for the supported skill, 20% less Poison duration), Viper Strike while dual wielding (+1 for that skill), Stacking Toxins and Building Toxins notables, a Martial Weapon modifier (+1, Poisons deal damage 10% slower).
 - 1.0.0 removed Poison sources from the passive tree, Poison chance from jewels and corruptions, and Poison I-III supports. GGG: "harder to inflict but more powerful."
 
 ## Necrotic Poison
